@@ -1,0 +1,13 @@
+{
+  "region": "us-west-1",
+  "app": {
+    "name": "way-education-backend",
+    "root": "backend",
+    "framework": "nestjs",
+    "httpPort": 3000,
+    "build": {
+      "command": "npm run build",
+      "outputDirectory": "dist"
+    }
+  }
+}
